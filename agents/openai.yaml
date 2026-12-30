@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code for Humans"
+  short_description: "按语言与项目惯例组织业务规则，让流程和数据变化清晰可追踪"
+  default_prompt: "用 $code-for-humans 评审这段代码，结合当前语言和项目惯例，指出哪些实现细节妨碍理解，哪些规则适合保留在一起。"
