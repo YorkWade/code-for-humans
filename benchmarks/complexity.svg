@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 380" role="img">
+<title>单函数认知复杂度峰值，R0 至 R5</title>
+<rect width="1080" height="380" rx="14" fill="#f7f9fc"/>
+<g font-family="system-ui, sans-serif" fill="#1b3047">
+<text x="27" y="38" text-anchor="start" fill="#1b3047" font-size="23" font-weight="700">单函数认知复杂度峰值</text>
+<line x1="735" y1="31" x2="775" y2="31" stroke="#9b4609" stroke-width="3" stroke-dasharray="7 4"/>
+<rect x="751" y="27" width="8" height="8" fill="#9b4609"/>
+<text x="785" y="37" text-anchor="start" fill="#9b4609" font-size="17" font-weight="600">不使用 Skill</text>
+<line x1="912" y1="31" x2="952" y2="31" stroke="#006d72" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="932" cy="31" r="4.5" fill="#006d72"/>
+<text x="962" y="37" text-anchor="start" fill="#006d72" font-size="17" font-weight="600">使用 Skill</text>
+<line x1="25" y1="60" x2="1055" y2="60" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="176" y="96" text-anchor="middle" fill="#1b3047" font-size="20" font-weight="650">双仓订单</text>
+<line x1="55" y1="323" x2="300" y2="323" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="43" y="328" text-anchor="end" fill="#53677d" font-size="15" font-weight="400">0</text>
+<line x1="55" y1="283" x2="300" y2="283" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="43" y="288" text-anchor="end" fill="#53677d" font-size="15" font-weight="400">10</text>
+<line x1="55" y1="243" x2="300" y2="243" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="43" y="248" text-anchor="end" fill="#53677d" font-size="15" font-weight="400">20</text>
+<line x1="55" y1="203" x2="300" y2="203" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="43" y="208" text-anchor="end" fill="#53677d" font-size="15" font-weight="400">30</text>
+<line x1="55" y1="163" x2="300" y2="163" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="43" y="168" text-anchor="end" fill="#53677d" font-size="15" font-weight="400">40</text>
+<line x1="55" y1="123" x2="300" y2="123" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="43" y="128" text-anchor="end" fill="#53677d" font-size="15" font-weight="400">50</text>
+<text x="55" y="351" text-anchor="middle" fill="#53677d" font-size="15" font-weight="400">R0</text>
+<text x="104" y="351" text-anchor="middle" fill="#53677d" font-size="15" font-weight="400">R1</text>
+<text x="153" y="351" text-anchor="middle" fill="#53677d" font-size="15" font-weight="400">R2</text>
+<text x="202" y="351" text-anchor="middle" fill="#53677d" font-size="15" font-weight="400">R3</text>
+<text x="251" y="351" text-anchor="middle" fill="#53677d" font-size="15" font-weight="400">R4</text>
+<text x="300" y="351" text-anchor="middle" fill="#53677d" font-size="15" font-weight="400">R5</text>
+<line x1="55" y1="167" x2="104" y2="167" stroke="#9b4609" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="104" y1="167" x2="153" y2="131" stroke="#9b4609" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="153" y1="131" x2="202" y2="143" stroke="#9b4609" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="202" y1="143" x2="251" y2="143" stroke="#9b4609" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="251" y1="143" x2="300" y2="135" stroke="#9b4609" stroke-width="3" stroke-dasharray="7 4"/>
+<rect x="51" y="163" width="8" height="8" fill="#9b4609"/>
+<rect x="100" y="163" width="8" height="8" fill="#9b4609"/>
+<rect x="149" y="127" width="8" height="8" fill="#9b4609"/>
+<rect x="198" y="139" width="8" height="8" fill="#9b4609"/>
+<rect x="247" y="139" width="8" height="8" fill="#9b4609"/>
+<rect x="296" y="131" width="8" height="8" fill="#9b4609"/>
+<text x="311" y="138" text-anchor="start" fill="#9b4609" font-size="18" font-weight="700">47</text>
+<line x1="55" y1="215" x2="104" y2="215" stroke="#006d72" stroke-width="3" stroke-dasharray="none"/>
+<line x1="104" y1="215" x2="153" y2="215" stroke="#006d72" stroke-width="3" stroke-dasharray="none"/>
+<line x1="153" y1="215" x2="202" y2="227" stroke="#006d72" stroke-width="3" stroke-dasharray="none"/>
+<line x1="202" y1="227" x2="251" y2="227" stroke="#006d72" stroke-width="3" stroke-dasharray="none"/>
+<line x1="251" y1="227" x2="300" y2="215" stroke="#006d72" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="55" cy="215" r="4.5" fill="#006d72"/>
+<circle cx="104" cy="215" r="4.5" fill="#006d72"/>
+<circle cx="153" cy="215" r="4.5" fill="#006d72"/>
+<circle cx="202" cy="227" r="4.5" fill="#006d72"/>
+<circle cx="251" cy="227" r="4.5" fill="#006d72"/>
+<circle cx="300" cy="215" r="4.5" fill="#006d72"/>
+<text x="311" y="224" text-anchor="start" fill="#006d72" font-size="18" font-weight="700">27</text>
+<text x="529" y="96" text-anchor="middle" fill="#1b3047" font-size="20" font-weight="650">智能快递柜</text>
+<line x1="408" y1="323" x2="653" y2="323" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="396" y="328" text-anchor="end" fill="#53677d" font-size="15" font-weight="400">0</text>
+<line x1="408" y1="283" x2="653" y2="283" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="396" y="288" text-anchor="end" fill="#53677d" font-size="15" font-weight="400">10</text>
+<line x1="408" y1="243" x2="653" y2="243" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="396" y="248" text-anchor="end" fill="#53677d" font-size="15" font-weight="400">20</text>
+<line x1="408" y1="203" x2="653" y2="203" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="396" y="208" text-anchor="end" fill="#53677d" font-size="15" font-weight="400">30</text>
+<line x1="408" y1="163" x2="653" y2="163" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="396" y="168" text-anchor="end" fill="#53677d" font-size="15" font-weight="400">40</text>
+<line x1="408" y1="123" x2="653" y2="123" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="396" y="128" text-anchor="end" fill="#53677d" font-size="15" font-weight="400">50</text>
+<text x="408" y="351" text-anchor="middle" fill="#53677d" font-size="15" font-weight="400">R0</text>
+<text x="457" y="351" text-anchor="middle" fill="#53677d" font-size="15" font-weight="400">R1</text>
+<text x="506" y="351" text-anchor="middle" fill="#53677d" font-size="15" font-weight="400">R2</text>
+<text x="555" y="351" text-anchor="middle" fill="#53677d" font-size="15" font-weight="400">R3</text>
+<text x="604" y="351" text-anchor="middle" fill="#53677d" font-size="15" font-weight="400">R4</text>
+<text x="653" y="351" text-anchor="middle" fill="#53677d" font-size="15" font-weight="400">R5</text>
+<line x1="408" y1="255" x2="457" y2="255" stroke="#9b4609" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="457" y1="255" x2="506" y2="255" stroke="#9b4609" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="506" y1="255" x2="555" y2="255" stroke="#9b4609" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="555" y1="255" x2="604" y2="247" stroke="#9b4609" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="604" y1="247" x2="653" y2="223" stroke="#9b4609" stroke-width="3" stroke-dasharray="7 4"/>
+<rect x="404" y="251" width="8" height="8" fill="#9b4609"/>
+<rect x="453" y="251" width="8" height="8" fill="#9b4609"/>
+<rect x="502" y="251" width="8" height="8" fill="#9b4609"/>
+<rect x="551" y="251" width="8" height="8" fill="#9b4609"/>
+<rect x="600" y="243" width="8" height="8" fill="#9b4609"/>
+<rect x="649" y="219" width="8" height="8" fill="#9b4609"/>
+<text x="664" y="226" text-anchor="start" fill="#9b4609" font-size="18" font-weight="700">25</text>
+<line x1="408" y1="279" x2="457" y2="279" stroke="#006d72" stroke-width="3" stroke-dasharray="none"/>
+<line x1="457" y1="279" x2="506" y2="279" stroke="#006d72" stroke-width="3" stroke-dasharray="none"/>
+<line x1="506" y1="279" x2="555" y2="279" stroke="#006d72" stroke-width="3" stroke-dasharray="none"/>
+<line x1="555" y1="279" x2="604" y2="279" stroke="#006d72" stroke-width="3" stroke-dasharray="none"/>
+<line x1="604" y1="279" x2="653" y2="267" stroke="#006d72" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="408" cy="279" r="4.5" fill="#006d72"/>
+<circle cx="457" cy="279" r="4.5" fill="#006d72"/>
+<circle cx="506" cy="279" r="4.5" fill="#006d72"/>
+<circle cx="555" cy="279" r="4.5" fill="#006d72"/>
+<circle cx="604" cy="279" r="4.5" fill="#006d72"/>
+<circle cx="653" cy="267" r="4.5" fill="#006d72"/>
+<text x="664" y="276" text-anchor="start" fill="#006d72" font-size="18" font-weight="700">14</text>
+<text x="882" y="96" text-anchor="middle" fill="#1b3047" font-size="20" font-weight="650">库存管理</text>
+<line x1="761" y1="323" x2="1006" y2="323" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="749" y="328" text-anchor="end" fill="#53677d" font-size="15" font-weight="400">0</text>
+<line x1="761" y1="283" x2="1006" y2="283" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="749" y="288" text-anchor="end" fill="#53677d" font-size="15" font-weight="400">10</text>
+<line x1="761" y1="243" x2="1006" y2="243" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="749" y="248" text-anchor="end" fill="#53677d" font-size="15" font-weight="400">20</text>
+<line x1="761" y1="203" x2="1006" y2="203" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="749" y="208" text-anchor="end" fill="#53677d" font-size="15" font-weight="400">30</text>
+<line x1="761" y1="163" x2="1006" y2="163" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="749" y="168" text-anchor="end" fill="#53677d" font-size="15" font-weight="400">40</text>
+<line x1="761" y1="123" x2="1006" y2="123" stroke="#d6dfe8" stroke-width="1" stroke-dasharray="none"/>
+<text x="749" y="128" text-anchor="end" fill="#53677d" font-size="15" font-weight="400">50</text>
+<text x="761" y="351" text-anchor="middle" fill="#53677d" font-size="15" font-weight="400">R0</text>
+<text x="810" y="351" text-anchor="middle" fill="#53677d" font-size="15" font-weight="400">R1</text>
+<text x="859" y="351" text-anchor="middle" fill="#53677d" font-size="15" font-weight="400">R2</text>
+<text x="908" y="351" text-anchor="middle" fill="#53677d" font-size="15" font-weight="400">R3</text>
+<text x="957" y="351" text-anchor="middle" fill="#53677d" font-size="15" font-weight="400">R4</text>
+<text x="1006" y="351" text-anchor="middle" fill="#53677d" font-size="15" font-weight="400">R5</text>
+<line x1="761" y1="279" x2="810" y2="259" stroke="#9b4609" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="810" y1="259" x2="859" y2="251" stroke="#9b4609" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="859" y1="251" x2="908" y2="247" stroke="#9b4609" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="908" y1="247" x2="957" y2="247" stroke="#9b4609" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="957" y1="247" x2="1006" y2="223" stroke="#9b4609" stroke-width="3" stroke-dasharray="7 4"/>
+<rect x="757" y="275" width="8" height="8" fill="#9b4609"/>
+<rect x="806" y="255" width="8" height="8" fill="#9b4609"/>
+<rect x="855" y="247" width="8" height="8" fill="#9b4609"/>
+<rect x="904" y="243" width="8" height="8" fill="#9b4609"/>
+<rect x="953" y="243" width="8" height="8" fill="#9b4609"/>
+<rect x="1002" y="219" width="8" height="8" fill="#9b4609"/>
+<text x="1017" y="226" text-anchor="start" fill="#9b4609" font-size="18" font-weight="700">25</text>
+<line x1="761" y1="295" x2="810" y2="275" stroke="#006d72" stroke-width="3" stroke-dasharray="none"/>
+<line x1="810" y1="275" x2="859" y2="291" stroke="#006d72" stroke-width="3" stroke-dasharray="none"/>
+<line x1="859" y1="291" x2="908" y2="279" stroke="#006d72" stroke-width="3" stroke-dasharray="none"/>
+<line x1="908" y1="279" x2="957" y2="263" stroke="#006d72" stroke-width="3" stroke-dasharray="none"/>
+<line x1="957" y1="263" x2="1006" y2="239" stroke="#006d72" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="761" cy="295" r="4.5" fill="#006d72"/>
+<circle cx="810" cy="275" r="4.5" fill="#006d72"/>
+<circle cx="859" cy="291" r="4.5" fill="#006d72"/>
+<circle cx="908" cy="279" r="4.5" fill="#006d72"/>
+<circle cx="957" cy="263" r="4.5" fill="#006d72"/>
+<circle cx="1006" cy="239" r="4.5" fill="#006d72"/>
+<text x="1017" y="248" text-anchor="start" fill="#006d72" font-size="18" font-weight="700">21</text>
+</g></svg>

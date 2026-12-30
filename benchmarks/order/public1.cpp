@@ -1,0 +1,12 @@
+#include "order.hpp"
+#include <iostream>
+using namespace shop;
+using K = Kind;
+int main() {
+    Cart c{{1,0},{13000,1},{{{1,0},{0,0}}},true,3000,9};
+    if(simulate(c,{}).front().discount!=3800) return 1;
+    Cart s{{1,0},{1000,1},{{{1,0},{0,0}}},false,0,5};
+    Event pay{1,1,K::Pay,0,0,1500};
+    if(!simulate(s,{pay}).back().collected) return 2;
+    std::cout<<"public OK\n";
+}
