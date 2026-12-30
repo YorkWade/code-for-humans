@@ -1,0 +1,7 @@
+role,arm,model,effort,userTurns,skillFileCalls
+writer,no-skill,gpt-6.3-astra,high,1,0
+writer,with-skill,gpt-6.3-astra,high,1,1
+reader,no-skill,gpt-6.3-astra,high,1,0
+reader,with-skill,gpt-6.3-astra,high,1,0
+reader,no-skill,gpt-6.3-astra,high,1,0
+reader,with-skill,gpt-6.3-astra,high,1,0

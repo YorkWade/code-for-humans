@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 504" width="1200" height="504" role="img"><title>DeepSeek Flash · 单函数认知复杂度峰值 · R0 至 R5</title><rect width="1200" height="504" rx="18" fill="#F3F6F9"/><g font-family="Segoe UI,Microsoft YaHei,system-ui,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="26" y="32" text-anchor="start" fill="#006B68" font-size="16" font-weight="700">DeepSeek Flash    /    C++17</text>
+<text x="26" y="70" text-anchor="start" fill="#112E45" font-size="29" font-weight="700">单函数认知复杂度峰值</text>
+<polyline points="805,52.00 842,52.00" stroke="#A34A0D" fill="none" stroke-width="3.3" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<rect x="800" y="47" width="10" height="10" fill="#A34A0D"/>
+<rect x="837" y="47" width="10" height="10" fill="#A34A0D"/>
+<text x="858" y="59" text-anchor="start" fill="#A34A0D" font-size="18" font-weight="650">不使用 Skill</text>
+<polyline points="1000,52.00 1037,52.00" stroke="#006B68" fill="none" stroke-width="3.3" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="1000" cy="52" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<circle cx="1037" cy="52" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<text x="1053" y="59" text-anchor="start" fill="#006B68" font-size="18" font-weight="650">使用 Skill</text>
+<rect x="18" y="92" width="380" height="358" rx="12" fill="white"/>
+<text x="38" y="127" text-anchor="start" fill="#112E45" font-size="21" font-weight="700">双仓订单</text>
+<text x="377" y="127" text-anchor="end" fill="#52697D" font-size="18" font-weight="600">R5   165 → 12</text>
+<path d="M69 320h295" stroke="#DCE4EB" stroke-width="1"/>
+<text x="57" y="325" text-anchor="end" fill="#52697D" font-size="15" font-weight="400">0</text>
+<path d="M69 279h295" stroke="#DCE4EB" stroke-width="1"/>
+<text x="57" y="284" text-anchor="end" fill="#52697D" font-size="15" font-weight="400">45</text>
+<path d="M69 238h295" stroke="#DCE4EB" stroke-width="1"/>
+<text x="57" y="243" text-anchor="end" fill="#52697D" font-size="15" font-weight="400">90</text>
+<path d="M69 197h295" stroke="#DCE4EB" stroke-width="1"/>
+<text x="57" y="202" text-anchor="end" fill="#52697D" font-size="15" font-weight="400">135</text>
+<path d="M69 156h295" stroke="#DCE4EB" stroke-width="1"/>
+<text x="57" y="161" text-anchor="end" fill="#52697D" font-size="15" font-weight="400">180</text>
+<text x="72" y="347" text-anchor="middle" fill="#52697D" font-size="15" font-weight="500">R0</text>
+<text x="130" y="347" text-anchor="middle" fill="#52697D" font-size="15" font-weight="500">R1</text>
+<text x="188" y="347" text-anchor="middle" fill="#52697D" font-size="15" font-weight="500">R2</text>
+<text x="246" y="347" text-anchor="middle" fill="#52697D" font-size="15" font-weight="500">R3</text>
+<text x="304" y="347" text-anchor="middle" fill="#52697D" font-size="15" font-weight="500">R4</text>
+<text x="362" y="347" text-anchor="middle" fill="#52697D" font-size="15" font-weight="500">R5</text>
+<polyline points="72,208.84 130,206.11 188,183.33 246,177.87 304,174.22 362,169.67" stroke="#A34A0D" fill="none" stroke-width="3.3" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<rect x="67" y="203.84444444444443" width="10" height="10" fill="#A34A0D"/>
+<rect x="125" y="201.11111111111111" width="10" height="10" fill="#A34A0D"/>
+<rect x="183" y="178.33333333333334" width="10" height="10" fill="#A34A0D"/>
+<rect x="241" y="172.86666666666667" width="10" height="10" fill="#A34A0D"/>
+<rect x="299" y="169.22222222222223" width="10" height="10" fill="#A34A0D"/>
+<rect x="357" y="164.66666666666666" width="10" height="10" fill="#A34A0D"/>
+<polyline points="39,382.00" stroke="#A34A0D" fill="none" stroke-width="3.3" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<rect x="34" y="377" width="10" height="10" fill="#A34A0D"/>
+<text x="72" y="388" text-anchor="middle" fill="#A34A0D" font-size="18" font-weight="650">122</text>
+<text x="130" y="388" text-anchor="middle" fill="#A34A0D" font-size="18" font-weight="650">125</text>
+<text x="188" y="388" text-anchor="middle" fill="#A34A0D" font-size="18" font-weight="650">150</text>
+<text x="246" y="388" text-anchor="middle" fill="#A34A0D" font-size="18" font-weight="650">156</text>
+<text x="304" y="388" text-anchor="middle" fill="#A34A0D" font-size="18" font-weight="650">160</text>
+<text x="362" y="388" text-anchor="middle" fill="#A34A0D" font-size="18" font-weight="650">165</text>
+<polyline points="72,310.89 130,310.89 188,306.33 246,306.33 304,309.07 362,309.07" stroke="#006B68" fill="none" stroke-width="3.3" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="72" cy="310.8888888888889" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<circle cx="130" cy="310.8888888888889" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<circle cx="188" cy="306.3333333333333" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<circle cx="246" cy="306.3333333333333" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<circle cx="304" cy="309.06666666666666" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<circle cx="362" cy="309.06666666666666" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<rect x="27" y="399" width="362" height="32" rx="5" fill="#E8F6F3"/>
+<polyline points="39,417.00" stroke="#006B68" fill="none" stroke-width="3.3" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="39" cy="417" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<text x="72" y="423" text-anchor="middle" fill="#006B68" font-size="18" font-weight="650">10</text>
+<text x="130" y="423" text-anchor="middle" fill="#006B68" font-size="18" font-weight="650">10</text>
+<text x="188" y="423" text-anchor="middle" fill="#006B68" font-size="18" font-weight="650">15</text>
+<text x="246" y="423" text-anchor="middle" fill="#006B68" font-size="18" font-weight="650">15</text>
+<text x="304" y="423" text-anchor="middle" fill="#006B68" font-size="18" font-weight="650">12</text>
+<text x="362" y="423" text-anchor="middle" fill="#006B68" font-size="18" font-weight="650">12</text>
+<rect x="410" y="92" width="380" height="358" rx="12" fill="white"/>
+<text x="430" y="127" text-anchor="start" fill="#112E45" font-size="21" font-weight="700">智能快递柜</text>
+<text x="769" y="127" text-anchor="end" fill="#52697D" font-size="18" font-weight="600">R5   93 → 40</text>
+<path d="M461 320h295" stroke="#DCE4EB" stroke-width="1"/>
+<text x="449" y="325" text-anchor="end" fill="#52697D" font-size="15" font-weight="400">0</text>
+<path d="M461 279h295" stroke="#DCE4EB" stroke-width="1"/>
+<text x="449" y="284" text-anchor="end" fill="#52697D" font-size="15" font-weight="400">25</text>
+<path d="M461 238h295" stroke="#DCE4EB" stroke-width="1"/>
+<text x="449" y="243" text-anchor="end" fill="#52697D" font-size="15" font-weight="400">50</text>
+<path d="M461 197h295" stroke="#DCE4EB" stroke-width="1"/>
+<text x="449" y="202" text-anchor="end" fill="#52697D" font-size="15" font-weight="400">75</text>
+<path d="M461 156h295" stroke="#DCE4EB" stroke-width="1"/>
+<text x="449" y="161" text-anchor="end" fill="#52697D" font-size="15" font-weight="400">100</text>
+<text x="464" y="347" text-anchor="middle" fill="#52697D" font-size="15" font-weight="500">R0</text>
+<text x="522" y="347" text-anchor="middle" fill="#52697D" font-size="15" font-weight="500">R1</text>
+<text x="580" y="347" text-anchor="middle" fill="#52697D" font-size="15" font-weight="500">R2</text>
+<text x="638" y="347" text-anchor="middle" fill="#52697D" font-size="15" font-weight="500">R3</text>
+<text x="696" y="347" text-anchor="middle" fill="#52697D" font-size="15" font-weight="500">R4</text>
+<text x="754" y="347" text-anchor="middle" fill="#52697D" font-size="15" font-weight="500">R5</text>
+<polyline points="464,265.88 522,257.68 580,257.68 638,236.36 696,233.08 754,167.48" stroke="#A34A0D" fill="none" stroke-width="3.3" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<rect x="459" y="260.88" width="10" height="10" fill="#A34A0D"/>
+<rect x="517" y="252.68" width="10" height="10" fill="#A34A0D"/>
+<rect x="575" y="252.68" width="10" height="10" fill="#A34A0D"/>
+<rect x="633" y="231.36" width="10" height="10" fill="#A34A0D"/>
+<rect x="691" y="228.07999999999998" width="10" height="10" fill="#A34A0D"/>
+<rect x="749" y="162.48" width="10" height="10" fill="#A34A0D"/>
+<polyline points="431,382.00" stroke="#A34A0D" fill="none" stroke-width="3.3" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<rect x="426" y="377" width="10" height="10" fill="#A34A0D"/>
+<text x="464" y="388" text-anchor="middle" fill="#A34A0D" font-size="18" font-weight="650">33</text>
+<text x="522" y="388" text-anchor="middle" fill="#A34A0D" font-size="18" font-weight="650">38</text>
+<text x="580" y="388" text-anchor="middle" fill="#A34A0D" font-size="18" font-weight="650">38</text>
+<text x="638" y="388" text-anchor="middle" fill="#A34A0D" font-size="18" font-weight="650">51</text>
+<text x="696" y="388" text-anchor="middle" fill="#A34A0D" font-size="18" font-weight="650">53</text>
+<text x="754" y="388" text-anchor="middle" fill="#A34A0D" font-size="18" font-weight="650">93</text>
+<polyline points="464,275.72 522,275.72 580,275.72 638,259.32 696,259.32 754,254.40" stroke="#006B68" fill="none" stroke-width="3.3" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="464" cy="275.72" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<circle cx="522" cy="275.72" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<circle cx="580" cy="275.72" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<circle cx="638" cy="259.32" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<circle cx="696" cy="259.32" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<circle cx="754" cy="254.4" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<rect x="419" y="399" width="362" height="32" rx="5" fill="#E8F6F3"/>
+<polyline points="431,417.00" stroke="#006B68" fill="none" stroke-width="3.3" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="431" cy="417" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<text x="464" y="423" text-anchor="middle" fill="#006B68" font-size="18" font-weight="650">27</text>
+<text x="522" y="423" text-anchor="middle" fill="#006B68" font-size="18" font-weight="650">27</text>
+<text x="580" y="423" text-anchor="middle" fill="#006B68" font-size="18" font-weight="650">27</text>
+<text x="638" y="423" text-anchor="middle" fill="#006B68" font-size="18" font-weight="650">37</text>
+<text x="696" y="423" text-anchor="middle" fill="#006B68" font-size="18" font-weight="650">37</text>
+<text x="754" y="423" text-anchor="middle" fill="#006B68" font-size="18" font-weight="650">40</text>
+<rect x="802" y="92" width="380" height="358" rx="12" fill="white"/>
+<text x="822" y="127" text-anchor="start" fill="#112E45" font-size="21" font-weight="700">库存管理</text>
+<text x="1161" y="127" text-anchor="end" fill="#52697D" font-size="18" font-weight="600">R5   59 → 10</text>
+<path d="M853 320h295" stroke="#DCE4EB" stroke-width="1"/>
+<text x="841" y="325" text-anchor="end" fill="#52697D" font-size="15" font-weight="400">0</text>
+<path d="M853 279h295" stroke="#DCE4EB" stroke-width="1"/>
+<text x="841" y="284" text-anchor="end" fill="#52697D" font-size="15" font-weight="400">15</text>
+<path d="M853 238h295" stroke="#DCE4EB" stroke-width="1"/>
+<text x="841" y="243" text-anchor="end" fill="#52697D" font-size="15" font-weight="400">30</text>
+<path d="M853 197h295" stroke="#DCE4EB" stroke-width="1"/>
+<text x="841" y="202" text-anchor="end" fill="#52697D" font-size="15" font-weight="400">45</text>
+<path d="M853 156h295" stroke="#DCE4EB" stroke-width="1"/>
+<text x="841" y="161" text-anchor="end" fill="#52697D" font-size="15" font-weight="400">60</text>
+<text x="856" y="347" text-anchor="middle" fill="#52697D" font-size="15" font-weight="500">R0</text>
+<text x="914" y="347" text-anchor="middle" fill="#52697D" font-size="15" font-weight="500">R1</text>
+<text x="972" y="347" text-anchor="middle" fill="#52697D" font-size="15" font-weight="500">R2</text>
+<text x="1030" y="347" text-anchor="middle" fill="#52697D" font-size="15" font-weight="500">R3</text>
+<text x="1088" y="347" text-anchor="middle" fill="#52697D" font-size="15" font-weight="500">R4</text>
+<text x="1146" y="347" text-anchor="middle" fill="#52697D" font-size="15" font-weight="500">R5</text>
+<polyline points="856,248.93 914,235.27 972,232.53 1030,221.60 1088,197.00 1146,158.73" stroke="#A34A0D" fill="none" stroke-width="3.3" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<rect x="851" y="243.93333333333334" width="10" height="10" fill="#A34A0D"/>
+<rect x="909" y="230.26666666666665" width="10" height="10" fill="#A34A0D"/>
+<rect x="967" y="227.53333333333333" width="10" height="10" fill="#A34A0D"/>
+<rect x="1025" y="216.6" width="10" height="10" fill="#A34A0D"/>
+<rect x="1083" y="192.0" width="10" height="10" fill="#A34A0D"/>
+<rect x="1141" y="153.73333333333332" width="10" height="10" fill="#A34A0D"/>
+<polyline points="823,382.00" stroke="#A34A0D" fill="none" stroke-width="3.3" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<rect x="818" y="377" width="10" height="10" fill="#A34A0D"/>
+<text x="856" y="388" text-anchor="middle" fill="#A34A0D" font-size="18" font-weight="650">26</text>
+<text x="914" y="388" text-anchor="middle" fill="#A34A0D" font-size="18" font-weight="650">31</text>
+<text x="972" y="388" text-anchor="middle" fill="#A34A0D" font-size="18" font-weight="650">32</text>
+<text x="1030" y="388" text-anchor="middle" fill="#A34A0D" font-size="18" font-weight="650">36</text>
+<text x="1088" y="388" text-anchor="middle" fill="#A34A0D" font-size="18" font-weight="650">45</text>
+<text x="1146" y="388" text-anchor="middle" fill="#A34A0D" font-size="18" font-weight="650">59</text>
+<polyline points="856,311.80 914,309.07 972,309.07 1030,306.33 1088,303.60 1146,292.67" stroke="#006B68" fill="none" stroke-width="3.3" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="856" cy="311.8" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<circle cx="914" cy="309.06666666666666" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<circle cx="972" cy="309.06666666666666" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<circle cx="1030" cy="306.3333333333333" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<circle cx="1088" cy="303.6" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<circle cx="1146" cy="292.6666666666667" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<rect x="811" y="399" width="362" height="32" rx="5" fill="#E8F6F3"/>
+<polyline points="823,417.00" stroke="#006B68" fill="none" stroke-width="3.3" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="823" cy="417" r="5.2" fill="#006B68" stroke="white" stroke-width="1.5"/>
+<text x="856" y="423" text-anchor="middle" fill="#006B68" font-size="18" font-weight="650">3</text>
+<text x="914" y="423" text-anchor="middle" fill="#006B68" font-size="18" font-weight="650">4</text>
+<text x="972" y="423" text-anchor="middle" fill="#006B68" font-size="18" font-weight="650">4</text>
+<text x="1030" y="423" text-anchor="middle" fill="#006B68" font-size="18" font-weight="650">5</text>
+<text x="1088" y="423" text-anchor="middle" fill="#006B68" font-size="18" font-weight="650">6</text>
+<text x="1146" y="423" text-anchor="middle" fill="#006B68" font-size="18" font-weight="650">10</text>
+<text x="26" y="484" text-anchor="start" fill="#52697D" font-size="16" font-weight="450">R0 为初版，R1–R5 为连续变更。各图纵轴刻度独立，箭头按不使用 → 使用 Skill 排列。</text>
+<text x="1174" y="484" text-anchor="end" fill="#52697D" font-size="16" font-weight="500">每组一个持续会话</text>
+</g></svg>

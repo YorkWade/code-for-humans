@@ -1,0 +1,15 @@
+session,role,variant,skillCalls,commands,followups
+b27,reader,default,0,6,0
+b45,reader,default,0,6,0
+b68,reader,default,0,6,0
+b93,reader,default,0,6,0
+v08,maintainer,high,0,6,0
+v14,maintainer,high,0,6,0
+v26,maintainer,high,0,11,1
+v31,maintainer,high,0,6,0
+v43,maintainer,high,0,14,0
+v52,maintainer,high,0,7,1
+v69,maintainer,high,0,6,0
+v72,maintainer,high,0,6,0
+v87,maintainer,high,0,6,0
+v94,maintainer,high,0,13,0

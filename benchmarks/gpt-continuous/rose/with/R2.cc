@@ -1,0 +1,49 @@
+#include "GildedRose.h"
+#include <algorithm>
+
+using namespace std;
+
+GildedRose::GildedRose(vector<Item>& items) : items(items)
+{}
+
+namespace {
+int passQuality(int sellIn, int quality)
+{
+    if (sellIn <= 0) return 0;
+    if (sellIn <= 5) return quality + 3;
+    if (sellIn <= 10) return quality + 2;
+    return quality + 1;
+}
+
+int frozenLoss(int sellIn)
+{
+    if (sellIn <= 0) return 4;
+    if (sellIn <= 2) return 2;
+    if (sellIn <= 5) return 1;
+    return 0;
+}
+
+int nextQuality(const Item& item)
+{
+    const int rate = item.sellIn <= 0 ? 2 : 1;
+    if (item.name == "Aged Brie") return item.quality + rate;
+    if (item.name == "Backstage passes to a TAFKAL80ETC concert")
+        return passQuality(item.sellIn, item.quality);
+
+    if (item.name.rfind("Frozen ", 0) == 0)
+        return item.quality - frozenLoss(item.sellIn);
+
+    const bool conjured = item.name == "Conjured" || item.name.rfind("Conjured ", 0) == 0;
+    return item.quality - (conjured ? 2 : 1) * rate;
+}
+}
+
+void GildedRose::updateQuality()
+{
+    for (auto& item : items)
+    {
+        if (item.name == "Sulfuras, Hand of Ragnaros") continue;
+        item.quality = clamp(nextQuality(item), 0, 50);
+        --item.sellIn;
+    }
+}

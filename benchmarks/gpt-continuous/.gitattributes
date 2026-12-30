@@ -1,0 +1,3 @@
+# Preserve the exact bytes used for source hashes.
+*/with/R* -text whitespace=cr-at-eol
+*/without/R* -text whitespace=cr-at-eol
